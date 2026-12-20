@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وب‌سایت شخصی من</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>وب‌سایت شخصی</h2>
+    <nav>
+      <a href="#home">خانه</a>
+      <a href="#skills">مهارت‌ها</a>
+      <a href="#projects">نمونه‌کارها</a>
+      <a href="#contact">تماس</a>
+      <button id="adminBtn">پنل مدیریت</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>سلام، خوش آمدید!</h1>
+    <p>من یک طراح و علاقه‌مند به دنیای فناوری هستم.</p>
+    <a class="main-btn" href="#projects">مشاهده نمونه‌کارها</a>
+  </section>
+
+  <section id="skills">
+    <h2>مهارت‌های من</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>طراحی وب</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>نمونه‌کارهای من</h2>
+    <div id="projectList" class="projects"></div>
+  </section>
+
+  <section id="contact">
+    <h2>تماس با من</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="نام شما" required>
+      <input type="email" placeholder="ایمیل شما" required>
+      <textarea placeholder="پیام شما" required></textarea>
+      <button type="submit">ارسال پیام</button>
+    </form>
+    <p id="contactMessage"></p>
+  </section>
+
+  <section id="adminPanel" class="admin hidden">
+    <h2>پنل مدیریت</h2>
+    <p>مدیریت نمونه‌کارها</p>
+    <input id="projectTitle" type="text" placeholder="عنوان نمونه‌کار">
+    <textarea id="projectDescription" placeholder="توضیحات نمونه‌کار"></textarea>
+    <button id="addProject">اضافه کردن نمونه‌کار</button>
+    <div id="adminProjectList"></div>
+  </section>
+
+  <footer>
+    <p>تمامی حقوق محفوظ است - وب‌سایت شخصی من</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

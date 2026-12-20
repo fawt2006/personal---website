@@ -1,0 +1,129 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: #faf8f3;
+  color: #443b32;
+  line-height: 1.8;
+}
+
+header {
+  background: #fff;
+  padding: 15px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 10px #0000000a;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none;
+  color: #5b5146;
+}
+
+button, .main-btn {
+  background: #927b65;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: #eee7dc;
+}
+
+.hero h1 {
+  font-size: 35px;
+}
+
+section {
+  padding: 45px 8%;
+  text-align: center;
+}
+
+.skills, .projects {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skills span, .project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000a;
+}
+
+.project-card {
+  width: 250px;
+  text-align: right;
+}
+
+form, .admin {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd2c4;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.admin {
+  background: #eee7dc;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+.delete-btn {
+  background: #a64e4e;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #443b32;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+}
